@@ -1,11 +1,26 @@
 # ARGOS-RAL
- Automatically Extracting Partial Differential Equations from Data
+ Automating the discovery of partial differential equations in dynamical systems
 
 - All testing codes are in Tests/R_codes, and output data are in Tests/Outputs, ending with *.RData*.
 - The *Data* folder contains all PDE data used in the paper. 
 - The *Functions* folder contains all R functions used to build the candidate library and the recurrent adaptive lasso. 
 - The *PDE_solver* folder contains all codes for solving PDEs. 
 - The *Figures* folder contains the results *.png* graphs used in the paper and ann *.R* file used for creating *.png* graphs. 
+
+# Citation
+This repository contains codes and data for the paper [Automating the discovery of partial differential equations in dynamical systems](http://doi.org/10.1088/2632-2153/ad682f). If you use codes or data for academic research, you are encouraged to cite the following paper:
+```
+@article{Li_2024,
+author = {Weizhen Li and Rui Carvalho},
+title = {Automating the discovery of partial differential equations in dynamical systems},
+journal = {Machine Learning: Science and Technology},
+year = {2024},
+volume = {5},
+number = {3},
+pages = {035046},
+doi = {10.1088/2632-2153/ad682f}
+}
+```
 
 # Requirements
 ## Programming 
